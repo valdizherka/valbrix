@@ -2219,6 +2219,16 @@ export default {
       placeholderName: 'Max Mustermann',
       placeholderEmail: 'max@unternehmen.de',
       placeholderBusiness: 'Ihr Unternehmensname',
+      heardAboutLabel: 'Wie sind Sie auf uns aufmerksam geworden?',
+      heardAboutPlaceholder: 'Bitte auswählen (optional)',
+      heardAboutOptions: [
+        'Google-Suche',
+        'Google Maps',
+        'ChatGPT oder anderer KI-Assistent',
+        'Instagram oder Facebook',
+        'Empfehlung',
+        'Sonstiges',
+      ],
       placeholderMessage:
         'Was machen Sie, und wo hakt es gerade? Ein, zwei Sätze reichen.',
       submitButton: 'Kostenloses Strategiegespräch buchen',

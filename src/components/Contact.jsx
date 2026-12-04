@@ -44,7 +44,7 @@ export default function Contact() {
   const f = c.form
 
   const formRef = useRef(null)
-  const [formData, setFormData] = useState({ name: '', email: '', business: '', service: '', message: '' })
+  const [formData, setFormData] = useState({ name: '', email: '', business: '', service: '', message: '', heardAbout: '' })
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
@@ -64,7 +64,10 @@ export default function Contact() {
       reply_to:  formData.email,
       business:  formData.business,
       service:   formData.service,
-      message:   formData.message,
+      message:   formData.heardAbout
+        ? `${formData.message}\n\nWie aufmerksam geworden: ${formData.heardAbout}`
+        : formData.message,
+      heard_about: formData.heardAbout,
     }
 
     try {
@@ -83,7 +86,7 @@ export default function Contact() {
   const handleReset = () => {
     setSubmitted(false)
     setError('')
-    setFormData({ name: '', email: '', business: '', service: '', message: '' })
+    setFormData({ name: '', email: '', business: '', service: '', message: '', heardAbout: '' })
   }
 
   return (
@@ -168,6 +171,24 @@ export default function Contact() {
                     onChange={handleChange}
                   />
 
+                  <div>
+                    <label htmlFor="heardAbout" className="block text-xs font-semibold text-gray-500 mb-2 uppercase tracking-wider">
+                      {f.heardAboutLabel}
+                    </label>
+                    <select
+                      id="heardAbout"
+                      name="heardAbout"
+                      value={formData.heardAbout}
+                      onChange={handleChange}
+                      className={`w-full rounded-xl px-4 py-3.5 text-sm outline-none transition-all duration-300 ${formData.heardAbout ? 'text-gray-900' : 'text-gray-400'}`}
+                      style={{ background: '#f8fafc', border: '1px solid #e2e8f0' }}
+                    >
+                      <option value="">{f.heardAboutPlaceholder}</option>
+                      {f.heardAboutOptions.map((opt) => (
+                        <option key={opt} value={opt}>{opt}</option>
+                      ))}
+                    </select>
+                  </div>
 
                   <div>
                     <label className="block text-xs font-semibold text-gray-500 mb-2 uppercase tracking-wider">

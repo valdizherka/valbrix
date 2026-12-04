@@ -64,7 +64,7 @@ function GermanBody() {
 
       <Section title="5. Kontaktformular und Gratis-Video-Anfrage">
         <p>
-          Wenn Sie uns über das Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Formular (Name, E-Mail-Adresse, Unternehmensname, Nachricht) zum Zweck der Bearbeitung Ihrer Anfrage sowie für eventuell anschließende Rückfragen bei uns gespeichert und verarbeitet.
+          Wenn Sie uns über das Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Formular (Name, E-Mail-Adresse, Unternehmensname, Nachricht und, falls angegeben, wie Sie auf uns aufmerksam geworden sind) zum Zweck der Bearbeitung Ihrer Anfrage sowie für eventuell anschließende Rückfragen bei uns gespeichert und verarbeitet.
         </p>
         <p>
           Wenn Sie über das Formular „Gratis-Video“ ein Video anfordern, verarbeiten wir Ihre E-Mail-Adresse, um Ihnen das angeforderte Video zuzusenden und Sie gegebenenfalls im Zusammenhang mit dieser Anfrage zu kontaktieren.
@@ -170,7 +170,7 @@ function EnglishBody() {
 
       <Section title="5. Contact form and free video request">
         <p>
-          If you send us an inquiry through the contact form, the details you enter (name, email address, business name, message) are stored and processed by us to handle your inquiry and any follow-up questions.
+          If you send us an inquiry through the contact form, the details you enter (name, email address, business name, message and, if given, how you heard about us) are stored and processed by us to handle your inquiry and any follow-up questions.
         </p>
         <p>
           If you request a video through the "free video" form, we process your email address to send you the requested video and, where needed, to contact you about this request.

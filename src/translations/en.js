@@ -2217,6 +2217,16 @@ export default {
       placeholderName: 'John Smith',
       placeholderEmail: 'john@company.com',
       placeholderBusiness: 'Your Business Name',
+      heardAboutLabel: 'How did you hear about us?',
+      heardAboutPlaceholder: 'Please choose (optional)',
+      heardAboutOptions: [
+        'Google Search',
+        'Google Maps',
+        'ChatGPT or another AI assistant',
+        'Instagram or Facebook',
+        'Recommendation',
+        'Other',
+      ],
       placeholderMessage:
         "What do you do, and where are you stuck right now? A sentence or two is enough.",
       submitButton: 'Book My Free Strategy Call',
