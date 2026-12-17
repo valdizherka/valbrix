@@ -91,7 +91,7 @@ function GermanBody() {
 
       <Section title="7. Cookies und lokale Speicherung">
         <p>
-          Diese Website verwendet keine Tracking- oder Werbe-Cookies. (Ausnahme: Wenn Sie die Google-Maps-Karte laden, kann Google Cookies setzen, siehe Punkt 8.) Zur Speicherung Ihrer gewählten Sprache (Deutsch/Englisch) nutzen wir den lokalen Speicher Ihres Browsers (localStorage). Diese Speicherung ist technisch notwendig für die Funktion der Sprachumschaltung und bedarf daher keiner gesonderten Einwilligung (§ 25 Abs. 2 TDDDG). Es werden dabei keine Daten an uns oder Dritte übertragen - die Information verbleibt ausschließlich auf Ihrem Gerät.
+          Diese Website verwendet keine Tracking- oder Werbe-Cookies. (Ausnahmen: Wenn Sie die Google-Maps-Karte laden, kann Google Cookies setzen, siehe Punkt 8. Wenn Sie den Terminkalender laden, kann Calendly Cookies setzen, siehe Punkt 9.) Zur Speicherung Ihrer gewählten Sprache (Deutsch/Englisch) nutzen wir den lokalen Speicher Ihres Browsers (localStorage). Diese Speicherung ist technisch notwendig für die Funktion der Sprachumschaltung und bedarf daher keiner gesonderten Einwilligung (§ 25 Abs. 2 TDDDG). Es werden dabei keine Daten an uns oder Dritte übertragen - die Information verbleibt ausschließlich auf Ihrem Gerät.
         </p>
       </Section>
 
@@ -107,7 +107,22 @@ function GermanBody() {
         </p>
       </Section>
 
-      <Section title="9. Änderung dieser Datenschutzerklärung">
+      <Section title="9. Terminbuchung (Calendly)">
+        <p>
+          Auf der Seite „Termin buchen“ können Sie einen Termin für einen kostenlosen Sichtbarkeits-Check buchen. Dafür nutzen wir den Dienst Calendly (Calendly LLC, 115 E Main St, Ste A1B, Buford, GA 30518, USA). Der Kalender wird erst geladen, wenn Sie auf „Kalender öffnen und Termin wählen“ klicken. Vorher wird keine Verbindung zu Calendly hergestellt.
+        </p>
+        <p>
+          Nach dem Klick überträgt Ihr Browser Daten an Calendly, insbesondere Ihre IP-Adresse, Datum und Uhrzeit sowie die aufgerufene Seite. Calendly kann dabei Cookies setzen. Wenn Sie einen Termin buchen, verarbeitet Calendly die Angaben, die Sie eingeben (Name, E-Mail-Adresse, Telefonnummer, Name und Ort Ihres Betriebs) und den gewählten Termin, und überträgt den Termin in unseren Kalender (Google Calendar). Wir nutzen diese Angaben, um den Termin vorzubereiten und durchzuführen.
+        </p>
+        <p>
+          Rechtsgrundlage für das Laden des Kalenders ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Rechtsgrundlage für die Terminbuchung ist die Anbahnung eines Vertrags auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Calendly verarbeitet Daten auch in den USA. Die Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. die Standardvertragsklauseln der EU-Kommission. Ihre Angaben verbleiben bei uns, bis Sie die Löschung verlangen oder der Zweck entfällt.
+        </p>
+        <p>
+          Weitere Informationen finden Sie in der Datenschutzerklärung von Calendly: <a href="https://calendly.com/privacy" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 underline">calendly.com/privacy</a>.
+        </p>
+      </Section>
+
+      <Section title="10. Änderung dieser Datenschutzerklärung">
         <p>
           Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen umzusetzen. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.
         </p>
@@ -197,7 +212,7 @@ function EnglishBody() {
 
       <Section title="7. Cookies and local storage">
         <p>
-          This website uses no tracking or advertising cookies. (Exception: if you load the Google Maps map, Google may set cookies, see section 8.) To remember your chosen language (German/English), we use your browser's local storage (localStorage). This is technically necessary for the language switch to work and therefore does not require separate consent (§ 25(2) TDDDG). No data is sent to us or third parties in the process. The information stays on your device only.
+          This website uses no tracking or advertising cookies. (Exceptions: if you load the Google Maps map, Google may set cookies, see section 8. If you load the booking calendar, Calendly may set cookies, see section 9.) To remember your chosen language (German/English), we use your browser's local storage (localStorage). This is technically necessary for the language switch to work and therefore does not require separate consent (§ 25(2) TDDDG). No data is sent to us or third parties in the process. The information stays on your device only.
         </p>
       </Section>
 
@@ -213,7 +228,22 @@ function EnglishBody() {
         </p>
       </Section>
 
-      <Section title="9. Changes to this privacy policy">
+      <Section title="9. Booking a call (Calendly)">
+        <p>
+          On the "Book a call" page you can book a free visibility check. For this we use the service Calendly (Calendly LLC, 115 E Main St, Ste A1B, Buford, GA 30518, USA). The calendar is only loaded when you click "Kalender öffnen und Termin wählen". Before that, no connection to Calendly is made.
+        </p>
+        <p>
+          After the click your browser sends data to Calendly, in particular your IP address, date and time and the page visited. Calendly may set cookies. When you book, Calendly processes the details you enter (name, email address, phone number, name and town of your business) and the time you pick, and adds the appointment to our calendar (Google Calendar). We use these details to prepare and hold the call.
+        </p>
+        <p>
+          The legal basis for loading the calendar is your consent given by the click (Art. 6(1)(a) GDPR, § 25(1) TDDDG). The legal basis for the booking is taking steps towards a contract at your request (Art. 6(1)(b) GDPR). Calendly also processes data in the USA. The transfer is based on the EU-US Data Privacy Framework or the European Commission's standard contractual clauses. Your details stay with us until you ask us to delete them or the purpose no longer applies.
+        </p>
+        <p>
+          More information is in Calendly's privacy policy: <a href="https://calendly.com/privacy" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 underline">calendly.com/privacy</a>.
+        </p>
+      </Section>
+
+      <Section title="10. Changes to this privacy policy">
         <p>
           We reserve the right to update this privacy policy so it always meets current legal requirements or reflects changes to our services. The new privacy policy then applies to your next visit.
         </p>

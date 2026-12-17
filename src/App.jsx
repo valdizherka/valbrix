@@ -13,6 +13,8 @@ import DatenschutzPage from './pages/DatenschutzPage'
 import HardestWorkingSeoPage from './pages/HardestWorkingSeoPage'
 import AreaPage from './pages/AreaPage'
 import GoogleAiRankingPage from './pages/GoogleAiRankingPage'
+import CheckPage from './pages/CheckPage'
+import TerminPage from './pages/TerminPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
@@ -35,6 +37,8 @@ function App() {
           <Route path="datenschutz" element={<DatenschutzPage />} />
           <Route path="hardest-working-seo-expert-kaufbeuren" element={<HardestWorkingSeoPage />} />
           <Route path="seo-agentur-kaufbeuren-google-ki" element={<GoogleAiRankingPage />} />
+          <Route path="check" element={<CheckPage />} />
+          <Route path="termin" element={<TerminPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

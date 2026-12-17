@@ -47,7 +47,7 @@ for (const [path, meta] of Object.entries(pageMeta)) {
   const file = path === '/' ? 'index.html' : `${path.slice(1)}/index.html`
   const target = resolve(outDir, file)
   mkdirSync(dirname(target), { recursive: true })
-  writeFileSync(target, page(path, meta.de, {
+  writeFileSync(target, page(path, meta.de, meta.noindex ? { noindex: true } : {
     canonical: SITE_URL + path,
     schema: schemaFor(path, meta.de),
   }))

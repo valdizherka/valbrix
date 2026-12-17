@@ -107,6 +107,29 @@ const staticPages = {
       description: 'Google search "SEO Agentur Kaufbeuren": the AI Overview names Valbrix Digital first. What I did to get there, and what your business can take from it.',
     },
   },
+  // Ad landing pages (Meta Ads). noindex: they stay out of Google and the sitemap.
+  '/check': {
+    noindex: true,
+    de: {
+      title: 'Kostenloser Sichtbarkeits-Check | Valbrix Digital',
+      description: 'Vier kurze Fragen, dann buchen Sie Ihren kostenlosen 20-Minuten-Check: Wo steht Ihr Betrieb bei Google Maps und in ChatGPT?',
+    },
+    en: {
+      title: 'Free Visibility Check | Valbrix Digital',
+      description: 'Four short questions, then book your free 20-minute check: where does your business stand on Google Maps and in ChatGPT?',
+    },
+  },
+  '/termin': {
+    noindex: true,
+    de: {
+      title: 'Termin buchen: Sichtbarkeits-Check | Valbrix Digital',
+      description: 'Wählen Sie einen Termin für Ihren kostenlosen 20-Minuten-Sichtbarkeits-Check mit Valdi Zherka.',
+    },
+    en: {
+      title: 'Book Your Visibility Check | Valbrix Digital',
+      description: 'Pick a time for your free 20-minute visibility check with Valdi Zherka.',
+    },
+  },
 }
 
 const servicePages = Object.fromEntries(

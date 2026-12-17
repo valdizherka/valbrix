@@ -29,7 +29,7 @@ export default function usePageMeta(path) {
 
     const canonical = document.head.querySelector('link[rel="canonical"]')
     const robots = document.head.querySelector('meta[name="robots"]')
-    if (entry) {
+    if (entry && !entry.noindex) {
       setHeadTag('link[rel="canonical"]', () => {
         const t = document.createElement('link')
         t.setAttribute('rel', 'canonical')
