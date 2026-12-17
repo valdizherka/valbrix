@@ -26,7 +26,7 @@ export default function TerminPage() {
           Wählen Sie Ihren Termin für den Sichtbarkeits-Check
         </h1>
         <p className="text-gray-600 text-lg leading-relaxed mb-8">
-          20 Minuten per Telefon oder Video, kostenlos. Vor dem Termin schaue ich mir Ihren Betrieb bei Google Maps und in ChatGPT an. Im Gespräch zeige ich Ihnen, was ich gefunden habe, und Sie entscheiden, ob Sie daran etwas ändern möchten.
+          20 Minuten per Telefon oder Video, kostenlos. Vor dem Termin schaue ich mir Ihren Betrieb bei Google und in ChatGPT an. Im Gespräch zeige ich Ihnen, was ich gefunden habe, und Sie entscheiden, ob Sie daran etwas ändern möchten.
         </p>
 
         {BOOKING_URL ? (

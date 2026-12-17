@@ -112,11 +112,11 @@ const staticPages = {
     noindex: true,
     de: {
       title: 'Kostenloser Sichtbarkeits-Check | Valbrix Digital',
-      description: 'Vier kurze Fragen, dann buchen Sie Ihren kostenlosen 20-Minuten-Check: Wo steht Ihr Betrieb bei Google Maps und in ChatGPT?',
+      description: 'Vier kurze Fragen, dann buchen Sie Ihren kostenlosen 20-Minuten-Check: Wo steht Ihr Betrieb bei Google und in ChatGPT?',
     },
     en: {
       title: 'Free Visibility Check | Valbrix Digital',
-      description: 'Four short questions, then book your free 20-minute check: where does your business stand on Google Maps and in ChatGPT?',
+      description: 'Four short questions, then book your free 20-minute check: where does your business stand on Google and in ChatGPT?',
     },
   },
   '/termin': {

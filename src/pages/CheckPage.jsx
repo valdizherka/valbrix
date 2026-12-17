@@ -28,7 +28,7 @@ const questions = [
   },
   {
     id: 'profile',
-    q: 'Haben Sie ein Google-Unternehmensprofil (der Eintrag bei Google Maps)?',
+    q: 'Haben Sie ein Google-Unternehmensprofil?',
     options: [
       { label: 'Ja' },
       { label: 'Nein' },
@@ -37,7 +37,7 @@ const questions = [
   },
   {
     id: 'budget',
-    q: 'Unsere Betreuung für Google Maps und KI-Suche kostet 1.000 € im Monat. Passt das, wenn es sich für Ihren Betrieb rechnet?',
+    q: 'Damit Ihr Betrieb bei Google und in ChatGPT gefunden wird, kostet unsere Betreuung 1.000 € im Monat. Passt das für Sie?',
     options: [
       { label: 'Ja, das passt' },
       { label: 'Das ist mir im Moment zu viel', stop: 'budget' },
@@ -82,7 +82,7 @@ export default function CheckPage() {
       <div className="max-w-2xl mx-auto px-6">
         <div className="section-label mb-5">Kostenloser Sichtbarkeits-Check</div>
         <h1 className="font-display font-black text-3xl md:text-5xl text-gray-900 tracking-tight leading-tight mb-5">
-          Finden Ihre Kunden Sie bei Google Maps und in ChatGPT?
+          Finden Ihre Kunden Sie bei Google und in ChatGPT?
         </h1>
         <p className="text-gray-600 text-lg leading-relaxed mb-10">
           In 20 Minuten zeige ich Ihnen, wo Ihr Betrieb heute steht und was Sie davon abhält, öfter gefunden zu werden. Vorher vier kurze Fragen, damit der Termin sich für Sie lohnt.
