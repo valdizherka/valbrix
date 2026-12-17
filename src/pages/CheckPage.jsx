@@ -37,10 +37,10 @@ const questions = [
   },
   {
     id: 'budget',
-    q: 'Damit Ihr Betrieb bei Google und in ChatGPT gefunden wird, kostet unsere Betreuung 1.000 € im Monat. Passt das für Sie?',
+    q: 'Damit Ihr Betrieb bei Google und in ChatGPT gefunden wird, kostet unsere Betreuung 1.000 € im Monat. Kommt das für Sie in Frage?',
     options: [
-      { label: 'Ja, das passt' },
-      { label: 'Das ist mir im Moment zu viel', stop: 'budget' },
+      { label: 'Ja, kommt in Frage' },
+      { label: 'Im Moment nicht', stop: 'budget' },
     ],
   },
 ]
