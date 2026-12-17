@@ -2620,6 +2620,7 @@ export default {
     servicesTitle: 'Leistungen',
     areasTitle: 'Einsatzgebiete',
     allAreasLink: 'Alle Einsatzgebiete',
+    aboutLink: 'Über mich',
     aboutValdiLink: 'Hardest Working SEO Expert in Kaufbeuren',
     contactTitle: 'Kontakt',
     emailLabel: 'E-Mail',

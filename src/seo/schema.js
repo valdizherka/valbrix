@@ -32,7 +32,7 @@ const business = {
     addressRegion: 'Bayern',
     addressCountry: 'DE',
   },
-  founder: { '@type': 'Person', name: 'Valdi Zherka' },
+  founder: { '@type': 'Person', '@id': `${SITE_URL}/#founder`, name: 'Valdi Zherka', url: `${SITE_URL}/ueber-mich` },
   areaServed: ['Kaufbeuren', 'Neugablonz', 'Hafenberg', 'Oberbeuren', 'Ostend', 'Kempten', 'Memmingen', 'Ostallgäu'],
   knowsAbout: ['Suchmaschinenoptimierung', 'Lokale SEO', 'Google Ads', 'Meta Ads', 'Social-Media-Marketing', 'Webdesign'],
   sameAs: SAME_AS,
@@ -98,6 +98,26 @@ export function schemaFor(path, meta) {
     })
     graph.push(faqPage(item.faq))
     graph.push(breadcrumbs([{ name: 'Einsatzgebiete', path: '/einsatzgebiete' }, { name: item.title, path }]))
+  } else if (path === '/ueber-mich') {
+    graph.push({
+      '@type': 'AboutPage',
+      '@id': `${SITE_URL}${path}#page`,
+      url: SITE_URL + path,
+      name: meta.title.split(' | ')[0],
+      about: { '@id': BUSINESS_ID },
+      mainEntity: { '@id': `${SITE_URL}/#founder` },
+    })
+    graph.push({
+      '@type': 'Person',
+      '@id': `${SITE_URL}/#founder`,
+      name: 'Valdi Zherka',
+      jobTitle: 'Inhaber',
+      worksFor: { '@id': BUSINESS_ID },
+      image: `${SITE_URL}/hardest-working-seo-expert-kaufbeuren.jpg`,
+      url: SITE_URL + path,
+      knowsAbout: business.knowsAbout,
+    })
+    graph.push(breadcrumbs([{ name: 'Über mich', path }]))
   } else if (path === '/faq') {
     graph.push(faqPage(de.faqPage.items))
     graph.push(breadcrumbs([{ name: 'FAQ', path }]))

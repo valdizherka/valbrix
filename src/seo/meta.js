@@ -107,6 +107,16 @@ const staticPages = {
       description: 'Google search "SEO Agentur Kaufbeuren": the AI Overview names Valbrix Digital first. What I did to get there, and what your business can take from it.',
     },
   },
+  '/ueber-mich': {
+    de: {
+      title: 'Über mich: Valdi Zherka, Inhaber von Valbrix Digital in Kaufbeuren | Valbrix Digital',
+      description: 'Valdi Zherka ist Valbrix Digital: SEO, Google Ads, Meta Ads, Social Media und Websites für Betriebe in Kaufbeuren und im Ostallgäu. Wer ich bin, für wen ich arbeite, alle Fakten.',
+    },
+    en: {
+      title: 'About Me: Valdi Zherka, Owner of Valbrix Digital in Kaufbeuren | Valbrix Digital',
+      description: 'Valdi Zherka is Valbrix Digital: SEO, Google Ads, Meta Ads, social media and websites for businesses in Kaufbeuren and the Ostallgäu. Who I am, who I work for, all the facts.',
+    },
+  },
   // Ad landing pages (Meta Ads). noindex: they stay out of Google and the sitemap.
   '/check': {
     noindex: true,

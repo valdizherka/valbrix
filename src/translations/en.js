@@ -2618,6 +2618,7 @@ export default {
     servicesTitle: 'Services',
     areasTitle: 'Areas We Serve',
     allAreasLink: 'All Areas We Serve',
+    aboutLink: 'About me',
     aboutValdiLink: 'Hardest Working SEO Expert in Kaufbeuren',
     contactTitle: 'Contact',
     emailLabel: 'Email',
