@@ -91,7 +91,7 @@ function GermanBody() {
 
       <Section title="7. Cookies und lokale Speicherung">
         <p>
-          Diese Website verwendet keine Tracking- oder Werbe-Cookies. (Ausnahmen: Wenn Sie die Google-Maps-Karte laden, kann Google Cookies setzen, siehe Punkt 8. Wenn Sie den Terminkalender laden, kann Calendly Cookies setzen, siehe Punkt 9.) Zur Speicherung Ihrer gewählten Sprache (Deutsch/Englisch) nutzen wir den lokalen Speicher Ihres Browsers (localStorage). Diese Speicherung ist technisch notwendig für die Funktion der Sprachumschaltung und bedarf daher keiner gesonderten Einwilligung (§ 25 Abs. 2 TDDDG). Es werden dabei keine Daten an uns oder Dritte übertragen - die Information verbleibt ausschließlich auf Ihrem Gerät.
+          Diese Website verwendet keine Tracking- oder Werbe-Cookies. (Ausnahmen: Wenn Sie die Google-Maps-Karte laden, kann Google Cookies setzen, siehe Punkt 8. Wenn Sie den Terminkalender laden, kann Calendly Cookies setzen, siehe Punkt 9. Wenn Sie im Cookie-Hinweis zustimmen, setzt Meta Cookies, siehe Punkt 10.) Ihre Wahl im Cookie-Hinweis speichern wir ebenfalls im lokalen Speicher Ihres Browsers. Zur Speicherung Ihrer gewählten Sprache (Deutsch/Englisch) nutzen wir den lokalen Speicher Ihres Browsers (localStorage). Diese Speicherung ist technisch notwendig für die Funktion der Sprachumschaltung und bedarf daher keiner gesonderten Einwilligung (§ 25 Abs. 2 TDDDG). Es werden dabei keine Daten an uns oder Dritte übertragen - die Information verbleibt ausschließlich auf Ihrem Gerät.
         </p>
       </Section>
 
@@ -122,7 +122,22 @@ function GermanBody() {
         </p>
       </Section>
 
-      <Section title="10. Änderung dieser Datenschutzerklärung">
+      <Section title="10. Meta Pixel (nur mit Ihrer Einwilligung)">
+        <p>
+          Wir werben auf Facebook und Instagram. Um zu messen, ob diese Werbung wirkt, nutzen wir das Meta Pixel der Meta Platforms Ireland Limited (Merrion Road, Dublin 4, D04 X2K5, Irland). Das Pixel wird nur geladen, wenn Sie im Cookie-Hinweis auf „Akzeptieren“ klicken. Ohne Ihre Zustimmung wird keine Verbindung zu Meta hergestellt.
+        </p>
+        <p>
+          Nach Ihrer Zustimmung überträgt Ihr Browser Daten an Meta, insbesondere Ihre IP-Adresse, Browser- und Geräteinformationen, die aufgerufenen Seiten und ob Sie die Seite „Termin buchen“ erreicht haben. Meta setzt dafür Cookies. Meta kann diese Daten mit Ihrem Facebook- oder Instagram-Konto verbinden und auch in die USA übermitteln. Für die Erhebung und Übermittlung der Daten an Meta sind wir und Meta gemeinsam verantwortlich (Art. 26 DSGVO). Die Vereinbarung dazu finden Sie unter <a href="https://www.facebook.com/legal/controller_addendum" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 underline">facebook.com/legal/controller_addendum</a>.
+        </p>
+        <p>
+          Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen: unten auf jeder Seite unter „Cookie-Einstellungen“, dann „Ablehnen“.
+        </p>
+        <p>
+          Weitere Informationen finden Sie in der Datenschutzrichtlinie von Meta: <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 underline">facebook.com/privacy/policy</a>.
+        </p>
+      </Section>
+
+      <Section title="11. Änderung dieser Datenschutzerklärung">
         <p>
           Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen umzusetzen. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.
         </p>
@@ -212,7 +227,7 @@ function EnglishBody() {
 
       <Section title="7. Cookies and local storage">
         <p>
-          This website uses no tracking or advertising cookies. (Exceptions: if you load the Google Maps map, Google may set cookies, see section 8. If you load the booking calendar, Calendly may set cookies, see section 9.) To remember your chosen language (German/English), we use your browser's local storage (localStorage). This is technically necessary for the language switch to work and therefore does not require separate consent (§ 25(2) TDDDG). No data is sent to us or third parties in the process. The information stays on your device only.
+          This website uses no tracking or advertising cookies. (Exceptions: if you load the Google Maps map, Google may set cookies, see section 8. If you load the booking calendar, Calendly may set cookies, see section 9. If you agree in the cookie notice, Meta sets cookies, see section 10.) We also store your choice in the cookie notice in your browser's local storage. To remember your chosen language (German/English), we use your browser's local storage (localStorage). This is technically necessary for the language switch to work and therefore does not require separate consent (§ 25(2) TDDDG). No data is sent to us or third parties in the process. The information stays on your device only.
         </p>
       </Section>
 
@@ -243,7 +258,22 @@ function EnglishBody() {
         </p>
       </Section>
 
-      <Section title="10. Changes to this privacy policy">
+      <Section title="10. Meta Pixel (only with your consent)">
+        <p>
+          We advertise on Facebook and Instagram. To measure whether these ads work, we use the Meta Pixel of Meta Platforms Ireland Limited (Merrion Road, Dublin 4, D04 X2K5, Ireland). The Pixel is only loaded if you click "Akzeptieren" in the cookie notice. Without your consent no connection to Meta is made.
+        </p>
+        <p>
+          After your consent your browser sends data to Meta, in particular your IP address, browser and device information, the pages you view and whether you reached the "Book a call" page. Meta sets cookies for this. Meta may link this data to your Facebook or Instagram account and may also transfer it to the USA. We and Meta are joint controllers for collecting and transmitting the data to Meta (Art. 26 GDPR). The agreement is at <a href="https://www.facebook.com/legal/controller_addendum" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 underline">facebook.com/legal/controller_addendum</a>.
+        </p>
+        <p>
+          The legal basis is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time with effect for the future: at the bottom of every page under "Cookie-Einstellungen", then "Ablehnen".
+        </p>
+        <p>
+          More information is in Meta's privacy policy: <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 underline">facebook.com/privacy/policy</a>.
+        </p>
+      </Section>
+
+      <Section title="11. Changes to this privacy policy">
         <p>
           We reserve the right to update this privacy policy so it always meets current legal requirements or reflects changes to our services. The new privacy policy then applies to your next visit.
         </p>

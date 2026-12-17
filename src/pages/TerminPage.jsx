@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
+import { trackPixel } from '../seo/consent'
 
-// Booking page for the free check. Reaching this page is the lead event for
-// Meta Ads (the Pixel is not on the site yet).
+// Booking page for the free check. Reaching this page is the Meta Pixel
+// "Lead" event (only with cookie consent, see seo/consent.js).
 //
 // BOOKING_URL: the Calendly event "Kostenloser Sichtbarkeits-Check" (20 min,
 // Google Meet), as an inline embed. Empty = the page shows phone and email.
@@ -16,6 +17,9 @@ export default function TerminPage() {
   // Coming from the quiz the page would open scrolled down.
   useEffect(() => {
     window.scrollTo(0, 0)
+    // Meta Pixel "Lead": the visitor reached the booking page. Only sent if the
+    // Pixel is already loaded (consent given); otherwise loadPixel sends it.
+    trackPixel('Lead')
   }, [])
 
   return (

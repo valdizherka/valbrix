@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { META_PIXEL_ID, openConsentBanner } from '../seo/consent'
 import Logo from './Logo'
 import { useLanguage } from '../context/LanguageContext'
 
@@ -94,6 +95,15 @@ export default function Footer() {
               <Link to="/datenschutz" className="text-gray-400 hover:text-gray-900 text-xs transition-colors duration-200">
                 Datenschutz
               </Link>
+              {META_PIXEL_ID && (
+                <button
+                  type="button"
+                  onClick={openConsentBanner}
+                  className="text-gray-400 hover:text-gray-900 text-xs transition-colors duration-200"
+                >
+                  Cookie-Einstellungen
+                </button>
+              )}
               <a
                 href="https://instagram.com/valbrix.digital"
                 target="_blank"
